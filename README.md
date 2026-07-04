@@ -33,11 +33,7 @@ El dataset contiene información de propiedades, incluyendo variables como preci
 
 ## Actividad 1: Análisis exploratorio de datos
 
-Archivo:
-
-```text
-eda1.py
-```
+**Archivo:** [`eda1.py`](eda1.py)
 
 En esta primera parte se realizó una revisión general del dataset para conocer su estructura, cantidad de registros, columnas, tipos de datos, valores nulos, registros duplicados y posibles valores atípicos.
 
@@ -82,11 +78,7 @@ Uno de los hallazgos más importantes es que la variable `superficietotal_pies2`
 
 ## Actividad 2: Agrupamiento con K-Means
 
-Archivo:
-
-```text
-eda2.py
-```
+**Archivo:** [`eda2.py`](eda2.py)
 
 En esta etapa se desarrolló un código Python para aplicar el algoritmo **K-Means** sobre el dataset.
 
@@ -131,11 +123,7 @@ De acuerdo con los promedios obtenidos, el cluster 2 agrupa propiedades con mayo
 
 ## Actividad 3: Comparación con 2, 3 y 4 clusters
 
-Archivo:
-
-```text
-eda3.py
-```
+**Archivo:** [`eda3.py`](eda3.py)
 
 En esta parte se compararon agrupamientos usando **2, 3 y 4 clusters**. Para evaluar los resultados se utilizaron dos métricas:
 
@@ -166,11 +154,7 @@ Por estas razones, se considera que el agrupamiento con **2 clusters** es el má
 
 ## Actividad 4: Visualización de los grupos
 
-Archivo:
-
-```text
-eda4.py
-```
+**Archivo:** [`eda4.py`](eda4.py)
 
 En esta actividad se generaron gráficos de dispersión para visualizar los grupos creados por K-Means usando 2, 3 y 4 clusters.
 
@@ -190,7 +174,7 @@ En los gráficos:
 
 ### Gráfico con 4 clusters
 
-![Agrupamiento K-Means con 4 clusters](images/ieda4_k4.png)
+![Agrupamiento K-Means con 4 clusters](images/eda4_k4.png)
 
 ### Descripción de los gráficos
 
